@@ -1,23 +1,23 @@
 ---
 name: code-review
-description: Kod değişikliklerini güvenlik ve kalite açısından inceler
+description: Kod degisikliklerini guvenlik ve kalite acisindan inceler
 user-invocable: true
 allowed-tools: Read, Grep, Glob, Bash
 ---
 
-Son yapılan değişiklikleri incele:
+Son yapilan degisiklikleri incele:
 
-1. `git diff` ile değişiklikleri al
-2. Her değişiklik için şunları kontrol et:
-   - SQL injection riski var mı?
-   - Hassas veri sızıntısı var mı?
-   - Input validasyonu yapılmış mı?
-   - Type hint'ler eklenmiş mi?
-   - Hata yönetimi uygun mu?
+1. `git diff` ile degisiklikleri al
+2. Her degisiklik icin sunlari kontrol et:
+   - SQL injection riski var mi?
+   - Hassas veri sizintisi var mi?
+   - Input validasyonu yapilmis mi?
+   - TypeScript tipleri tanimlanmis mi?
+   - Hata yonetimi uygun mu?
 
-3. Sonuçları şu formatta raporla:
-   - Kritik: Hemen düzeltilmeli
-   - Uyarı: Düzeltilmesi önerilir
+3. Sonuclari su formatta raporla:
+   - Kritik: Hemen duzeltilmeli
+   - Uyari: Duzeltilmesi onerilir
    - Iyi: Standartlara uygun
 
-4. Her bulgu için dosya:satir numarasi ver
+4. Her bulgu icin dosya:satir numarasi ver

@@ -4,8 +4,10 @@
       "Read",
       "Grep",
       "Glob",
-      "Bash(pytest *)",
-      "Bash(ruff *)",
+      "Bash(npm test *)",
+      "Bash(npx jest *)",
+      "Bash(npx eslint *)",
+      "Bash(npx tsc *)",
       "Edit(src/**)",
       "Edit(tests/**)"
     ],

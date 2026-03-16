@@ -1,11 +1,11 @@
 ---
 paths:
-  - "src/api/**/*.py"
+  - "src/routes/**/*.ts"
 ---
 
 # API Gelistirme Kurallari
 - Tum endpoint'ler input validation yapmali
 - Standart hata response formati kullan
 - Rate limiting middleware ekle
-- OpenAPI dokumantasyonu zorunlu
-- Parametreli sorgu kullan, f-string ile SQL yasak
+- Request ve response tipleri tanimlanmali
+- Parametreli sorgu kullan, template literal ile SQL yasak
